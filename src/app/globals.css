@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   CSS Variables — Dark Mode (default)
+   ============================================================ */
+:root {
+  --color-bg: #060b18;
+  --color-surface: #0d1526;
+  --color-border: #1a2d4d;
+  --color-text: #e8f0ff;
+  --color-muted: #7a9abf;
+  --color-accent: #3B82F6;
+}
+
+/* ============================================================
+   CSS Variables — Light Mode
+   ============================================================ */
+.light {
+  --color-bg: #f0f6ff;
+  --color-surface: #ffffff;
+  --color-border: #c5d8f0;
+  --color-text: #0d1a2e;
+  --color-muted: #4a6080;
+  --color-accent: #1d4ed8;
+  --scrollbar-track: #e0ecff;
+  --scrollbar-thumb: #c5d8f0;
+  --scrollbar-hover: #1d4ed8;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* ── Dark mode body ── */
+body {
+  @apply bg-ink font-body antialiased;
+  color: var(--color-text);
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(59,130,246,0.18), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 90% 110%, rgba(37,99,235,0.12), transparent 55%),
+    radial-gradient(ellipse 40% 30% at 5% 55%,  rgba(99,102,241,0.08), transparent 50%);
+}
+
+/* ── Light mode body ── */
+.light body {
+  background-color: #f0f6ff;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(37,99,235,0.07), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 90% 110%, rgba(59,130,246,0.05), transparent 55%),
+    radial-gradient(ellipse 40% 30% at 5% 55%,  rgba(99,102,241,0.04), transparent 50%);
+  color: #0d1a2e;
+}
+
+::selection {
+  @apply bg-accent text-ink;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track  { background: #060b18; }
+::-webkit-scrollbar-thumb  { background: #1a2d4d; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #3B82F6; }
+
+.light ::-webkit-scrollbar-track  { background: #e0ecff; }
+.light ::-webkit-scrollbar-thumb  { background: #c5d8f0; }
+.light ::-webkit-scrollbar-thumb:hover { background: #1d4ed8; }
+
+/* ── Section divider ── */
+.section-rule {
+  @apply border-t border-ink-line;
+}
+
+/* ── Ghost number (nomor transparan dekoratif) ── */
+.ghost-number {
+  -webkit-text-stroke: 1px rgba(59,130,246,0.2);
+  color: transparent;
+  user-select: none;
+}
+
+/* ── Card skill ── */
+.skill-card {
+  background-color: rgba(13, 21, 38, 0.75);
+}
+.light .skill-card {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* ── Marquee ── */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+/* ============================================================
+   Light mode overrides untuk class Tailwind hardcoded
+   ============================================================ */
+.light .bg-ink        { background-color: #f0f6ff !important; }
+.light .bg-ink-soft   { background-color: #ffffff !important; }
+.light .bg-ink\/80,
+.light .bg-ink\/85,
+.light .bg-ink\/97    { background-color: rgba(240,246,255,0.95) !important; }
+.light .bg-ink-soft\/40 { background-color: rgba(255,255,255,0.65) !important; }
+.light .bg-ink-soft\/90 { background-color: rgba(255,255,255,0.95) !important; }
+
+.light .text-paper         { color: #0d1a2e !important; }
+.light .text-paper\/80,
+.light .text-paper\/85     { color: rgba(13,26,46,0.85) !important; }
+.light .text-muted         { color: #4a6080 !important; }
+.light .text-ink           { color: #f0f6ff !important; }
+
+.light .border-ink-line    { border-color: #c5d8f0 !important; }
+
+.light .text-accent        { color: #1d4ed8 !important; }
+.light .bg-accent          { background-color: #1d4ed8 !important; }
+.light .border-accent\/40  { border-color: rgba(29,78,216,0.4) !important; }
+.light .bg-accent\/10      { background-color: rgba(29,78,216,0.1) !important; }
+.light .text-accent\/90    { color: rgba(29,78,216,0.9) !important; }
+
+.light .ghost-number {
+  -webkit-text-stroke: 1px rgba(29,78,216,0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-marquee { animation: none; }
+}
