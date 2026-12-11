@@ -21,7 +21,7 @@ Berawal dari rasa ingin tahu tentang bagaimana perangkat fisik dan sistem digita
   // [PLACEHOLDER] Ganti dengan URL media sosial asli Anda
   socials: {
     linkedin: "https://www.linkedin.com/in/bima-adhasetra-0607072b8/",
-    github: "https://github.com/username",
+    github: "https://github.com/bimaadhasetra",
     instagram: "https://instagram.com/bimadhasetra",
   },
 };
