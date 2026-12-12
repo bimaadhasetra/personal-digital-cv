@@ -164,10 +164,10 @@ export const projects: Project[] = [
       "Ruijie",
     ],
     features: [
-      "Telemetri kelembapan tanah, suhu, dan kelembapan udara secara real-time",
-      "Aktuasi pompa otomatis melalui dual relay",
-      "Tampilan lokal LCD I2C 16x2",
-      "Dasbor web berbasis PHP/MySQL untuk visualisasi data",
+      "Deployment server JagaLog terisolasi pada Linux Container (LXC) di Proxmox VE",
+      "Integrasi pengiriman syslog otomatis dari perangkat router MikroTik dan gateway Ruijie",
+      "Agregasi, penyimpanan, dan pemfilteran log aktivitas jaringan secara terpusat",
+     "Pemantauan lalu lintas serta deteksi anomali keamanan jaringan secara real-time",
     ],
     image: "/images/projects/jagalog.jpg", // Letakkan file di public/images/projects/
   },
