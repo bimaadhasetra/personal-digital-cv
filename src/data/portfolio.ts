@@ -17,7 +17,7 @@ export const personal = {
     "Mahasiswa Sarjana Terapan (D4) Teknik Telekomunikasi Semester 7 dengan pengalaman industri langsung sebagai DWDM Engineer. Berfokus pada integrasi infrastruktur jaringan optik, sistem tertanam (IoT), dan otomasi perangkat lunak untuk menciptakan solusi teknis yang andal dan efisien.",
   aboutLong: `Berawal dari rasa ingin tahu tentang bagaimana perangkat fisik dan sistem digital saling terhubung, saya mendalami bidang teknik telekomunikasi, infrastruktur jaringan optik, hingga pengembangan sistem tertanam (IoT) dan otomasi alur kerja. Saya senang membangun solusi yang tidak hanya berjalan baik secara teknis, tetapi juga fungsional dan aplikatif.
 
-Berawal dari rasa ingin tahu tentang bagaimana perangkat fisik dan sistem digital saling terhubung, saya mendalami bidang teknik telekomunikasi, infrastruktur jaringan optik, hingga pengembangan sistem tertanam (IoT) dan otomasi alur kerja. Saya senang membangun solusi yang tidak hanya berjalan baik secara teknis, tetapi juga fungsional dan aplikatif.`,
+Di luar dunia rekayasa telekomunikasi dan proyek digital, saya biasanya menghabiskan waktu mendengarkan musik, bermain bola, atau menikmati perjalanan`,
   // [PLACEHOLDER] Ganti dengan URL media sosial asli Anda
   socials: {
     linkedin: "https://www.linkedin.com/in/bima-adhasetra-0607072b8/",
