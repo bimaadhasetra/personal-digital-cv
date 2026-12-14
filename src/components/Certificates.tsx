@@ -331,7 +331,7 @@ export default function Certificates() {
         <SectionHeading
           index="06"
           eyebrow="SERTIFIKAT"
-          title="Sertifikasi Kompetensi"
+          title="Sertifikasi dan Kemampuan Bahasa"
         />
 
         {/* Kartu Sertifikat NetAcad */}
