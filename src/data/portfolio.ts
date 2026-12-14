@@ -259,12 +259,28 @@ export const experiences: ExperienceItem[] = [
     location: "Jakarta, Indonesia",
     description: [
       "Memantau dan mengoperasikan jaringan transport optik DWDM menggunakan Huawei iMaster NCE serta Nokia NSP / WS-NOC.",
-      "Melaksanakan integrasi layanan 100G/OCh, pembaruan lembar kapasitas optik (OCh capacity sheet), penyusunan laporan span loss mingguan, serta perencanaan topologi Huawei HLD Ring3 dan Nokia Phase 3.",
-      "Melakukan pekerjaan lapangan di data center dan stasiun kereta api meliputi fiber optic patching, splicing, pengukuran OPM/OTDR, integrasi tautan DWDM/MPLS, serta pengoperasian perangkat keras Huawei OptiX OSN M12/M24 dan Nokia 1830 PSS-16II.",
+      "Melaksanakan integrasi layanan 100G/OCh, pembaruan lembar kapasitas optik (OCh capacity sheet), penyusunan laporan span loss mingguan, serta pembuatan desain topologi.",
+      "Melakukan pekerjaan lapangan di data center dan site PoP meliputi fiber optic patching, splicing, pengukuran OPM/OTDR, integrasi link DWDM/MPLS, serta pengoperasian perangkat keras Huawei OptiX OSN M12/M24 dan Nokia 1830 PSS-16II.",
     ],
     image: "/images/experiences/weave.jpg", // Letakkan file di public/images/experiences/
   },
 ];
+
+export interface CertificationItem {
+  title: string;
+  issuer: string;
+  verified: boolean;
+  note?: string;
+  details?: {
+    nim: string;
+    name: string;
+    dateOfTest: string;
+    className: string;
+    listening: number;
+    reading: number;
+    total: number;
+  };
+}
 
 export const education = {
   institution: "Politeknik Negeri Semarang",
@@ -299,7 +315,21 @@ export const education = {
       issuer: "Cisco Networking Academy",
       verified: true,
     },
-  ],
+    {
+      title: "TOEIC International",
+      issuer: "Test of English for International Communication",
+      verified: true,
+      details: {
+        nim: "43123104",
+        name: "BIMA ADHASETRA YODHA P",
+        dateOfTest: "11 August 2026",
+        className: "TE 4 B",
+        listening: 400,
+        reading: 350,
+        total: 750,
+      },
+    },
+  ] as CertificationItem[],
 };
 
 export const contact = {
