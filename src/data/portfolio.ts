@@ -13,6 +13,7 @@ export const personal = {
   tagline:
     "DWDM & Optical Transport Support · Pengembang IoT & Sistem Tertanam",
   location: "Semarang, Indonesia",
+  email: "bimaadhasetra@gmail.com",
   aboutShort:
     "Mahasiswa Sarjana Terapan (D4) Teknik Telekomunikasi Semester 7 dengan pengalaman industri langsung sebagai DWDM Engineer. Berfokus pada integrasi infrastruktur jaringan optik, sistem tertanam (IoT), dan otomasi perangkat lunak untuk menciptakan solusi teknis yang andal dan efisien.",
   aboutLong: `Berawal dari rasa ingin tahu tentang bagaimana perangkat fisik dan sistem digital saling terhubung, saya mendalami bidang teknik telekomunikasi, infrastruktur jaringan optik, hingga pengembangan sistem tertanam (IoT) dan otomasi alur kerja. Saya senang membangun solusi yang tidak hanya berjalan baik secara teknis, tetapi juga fungsional dan aplikatif.
@@ -55,6 +56,7 @@ export const navLinks = [
   { label: "Proyek", href: "#proyek" },
   { label: "Pengalaman", href: "#pengalaman" },
   { label: "Pendidikan", href: "#pendidikan" },
+  { label: "Sertifikat", href: "#sertifikat" },
   { label: "Kontak", href: "#kontak" },
 ];
 
@@ -228,6 +230,7 @@ export interface ExperienceItem {
   division?: string;
   location: string;
   description: string[];
+  image?: string; // path dari /public, contoh: "/images/experiences/nama.jpg"
 }
 
 export const experiences: ExperienceItem[] = [
@@ -243,6 +246,7 @@ export const experiences: ExperienceItem[] = [
       "Bertanggung jawab atas keseluruhan operasional bisnis, mencakup proses pengadaan produk (sourcing), verifikasi keaslian barang (authenticity check), pengelolaan katalog dan fotografi produk, pemasaran digital, serta pelayanan pelanggan.",
       "Menyusun strategi penetapan harga dan pengelolaan inventaris dengan mempertimbangkan tren serta permintaan pasar guna meningkatkan efisiensi perputaran stok dan mempertahankan kepercayaan serta kepuasan pelanggan.",
     ],
+    image: "/images/experiences/bagus2stock.jpg", // Letakkan file di public/images/experiences/
   },
   {
     id: "weave",
@@ -258,12 +262,13 @@ export const experiences: ExperienceItem[] = [
       "Melaksanakan integrasi layanan 100G/OCh, pembaruan lembar kapasitas optik (OCh capacity sheet), penyusunan laporan span loss mingguan, serta perencanaan topologi Huawei HLD Ring3 dan Nokia Phase 3.",
       "Melakukan pekerjaan lapangan di data center dan stasiun kereta api meliputi fiber optic patching, splicing, pengukuran OPM/OTDR, integrasi tautan DWDM/MPLS, serta pengoperasian perangkat keras Huawei OptiX OSN M12/M24 dan Nokia 1830 PSS-16II.",
     ],
+    image: "/images/experiences/weave.jpg", // Letakkan file di public/images/experiences/
   },
 ];
 
 export const education = {
   institution: "Politeknik Negeri Semarang",
-  faculty: "Jurusan Teknik Elektro",
+  faculty: "D4 Teknik Telekomunikasi",
   program:
     "Sarjana Terapan (D4) Teknik Telekomunikasi — Semester 7",
   status: "Sedang Berjalan",
@@ -275,15 +280,19 @@ export const education = {
   },
   certifications: [
     {
-      title: "Cisco Certified Network Associate (CCNA)",
+      title: "CCNA: Introduction to Networks",
       issuer: "Cisco Networking Academy",
       verified: true,
     },
     {
-      title: "Cisco DevNet Associate (DEVASC)",
+      title: "CCNA: Enterprise Networking, Security, and Automation",
       issuer: "Cisco Networking Academy",
       verified: true,
-      note: "Praktikum Python, Git, dan Keamanan Jaringan",
+    },
+    {
+      title: "CCNA: Switching, Routing, and Wireless Essentials",
+      issuer: "Cisco Networking Academy",
+      verified: true,
     },
     {
       title: "Linux Unhatched",
@@ -297,10 +306,4 @@ export const contact = {
   heading: "Mari Terhubung",
   subheading:
     "Terbuka untuk peluang kerja sama, proyek, maupun diskusi seputar jaringan optik, IoT, dan otomasi.",
-  formLabels: {
-    name: "Nama",
-    email: "Email",
-    message: "Pesan",
-    submit: "Kirim Pesan",
-  },
 };

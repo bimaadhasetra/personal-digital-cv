@@ -4,7 +4,7 @@ Website portofolio pribadi berbahasa Indonesia untuk menampilkan profil profesio
 
 ## Deskripsi Proyek
 
-Situs ini merupakan aplikasi web satu halaman (*single-page portfolio*) yang menyajikan informasi lengkap mengenai profil, keahlian, proyek, pengalaman kerja, pendidikan, sertifikasi, dan formulir kontak dalam antarmuka responsif dengan dukungan tema gelap (*dark mode*) dan terang (*light mode*).
+Situs ini merupakan aplikasi web satu halaman (*single-page portfolio*) yang menyajikan informasi lengkap mengenai profil, keahlian, proyek, pengalaman kerja, pendidikan, sertifikat kompetensi, dan kontak profesional dalam antarmuka responsif dengan dukungan tema gelap (*dark mode*) dan terang (*light mode*).
 
 ### Bagian Utama Website
 
@@ -12,9 +12,10 @@ Situs ini merupakan aplikasi web satu halaman (*single-page portfolio*) yang men
 - **Tentang (`About`)** — Ringkasan latar belakang dan daftar fokus rekayasa.
 - **Keahlian (`Skills`)** — Pengelompokan keahlian teknis (Jaringan Optik & Komputer, IoT & Sistem Tertanam, Alat & Platform) serta *Soft Skills*.
 - **Proyek (`Projects`)** — Etalase proyek lengkap dengan deskripsi, daftar teknologi, fitur utama, dan tampilan detail modal.
-- **Pengalaman (`Experience`)** — Lini masa pengalaman profesional dan kewirausahaan.
-- **Pendidikan & Sertifikasi (`Education`)** — Riwayat pendidikan tinggi, SMA, serta sertifikasi industri.
-- **Kontak (`Contact`)** — Tautan media sosial (LinkedIn, GitHub, Instagram) dan formulir pesan interaktif.
+- **Pengalaman (`Experience`)** — Lini masa pengalaman profesional dan kewirausahaan, dilengkapi kantong foto dokumentasi.
+- **Pendidikan (`Education`)** — Riwayat pendidikan tinggi (Politeknik Negeri Semarang) dan SMA (SMA Negeri Colomadu) yang ditampilkan berdampingan.
+- **Sertifikat (`Certificates`)** — Daftar sertifikasi kompetensi Cisco Networking Academy lengkap dengan lencana SVG terverifikasi (`CCNA: Introduction to Networks`, `CCNA: Enterprise Networking, Security, and Automation`, `CCNA: Switching, Routing, and Wireless Essentials`, dan `Linux Unhatched`).
+- **Kontak (`Contact`)** — Tautan email (`bimaadhasetra@gmail.com`) dan media sosial profesional (`LinkedIn`, `GitHub`, `Instagram`).
 
 Seluruh data konten terpusat pada satu file di `src/data/portfolio.ts` sehingga mudah diperbarui tanpa harus mengubah komponen UI.
 
@@ -42,9 +43,9 @@ npm start       # Menjalankan hasil build produksi
 
 ## Kustomisasi
 
-- **Konten Situs:** Ubah data profil, sosial media, keahlian, proyek, pengalaman, pendidikan, dan teks kontak di `src/data/portfolio.ts`.
+- **Konten Situs:** Ubah data profil, email, sosial media, keahlian, proyek, pengalaman, pendidikan, sertifikat, dan teks kontak di `src/data/portfolio.ts`.
+- **Gambar Proyek & Pengalaman:** Simpan gambar di `public/images/projects/` dan `public/images/experiences/`, lalu atur properti `image` masing-masing item di `src/data/portfolio.ts`.
 - **Tema & Warna:** Konfigurasi palet warna (latar gelap `#060b18`, latar terang `#f0f6ff`, dan aksen biru `#3B82F6`) serta font berada di `tailwind.config.ts` dan `src/app/globals.css`.
-- **Formulir Kontak:** Handler `onSubmit` di `src/components/Contact.tsx` masih berupa *placeholder* dan dapat dihubungkan ke layanan pengiriman pesan (misalnya Formspree atau Resend).
 
 ## Deploy ke Vercel
 

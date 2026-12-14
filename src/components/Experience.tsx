@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
-import { Building2, MapPin, ChevronRight } from "lucide-react";
+import { Building2, MapPin, ChevronRight, ImageIcon } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import { experiences } from "@/data/portfolio";
 
@@ -49,6 +50,28 @@ export default function Experience() {
                   <p className="mt-2 inline-block rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 text-xs text-accent">
                     {exp.badge}
                   </p>
+
+                  {/* Kantong foto pengalaman */}
+                  <div className="group relative mt-5 aspect-[16/10] w-full max-w-sm overflow-hidden rounded-2xl border border-ink-line bg-ink-soft/40 md:ml-auto">
+                    {exp.image ? (
+                      <Image
+                        src={exp.image}
+                        alt={`Dokumentasi ${exp.company}`}
+                        fill
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                        sizes="(max-width: 768px) 100vw, 384px"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full flex-col items-center justify-center gap-2 border border-dashed border-ink-line/80 p-4 text-center">
+                        <span className="flex h-10 w-10 items-center justify-center rounded-full border border-accent/30 bg-accent/10 text-accent">
+                          <ImageIcon size={18} />
+                        </span>
+                        <span className="font-mono text-[11px] text-muted">
+                          Kantong Foto · {exp.company}
+                        </span>
+                      </div>
+                    )}
+                  </div>
                 </div>
 
                 {/* Konten */}

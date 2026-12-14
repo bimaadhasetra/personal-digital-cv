@@ -113,6 +113,7 @@ body {
 .light .text-paper         { color: #0d1a2e !important; }
 .light .text-paper\/80,
 .light .text-paper\/85     { color: rgba(13,26,46,0.85) !important; }
+.light .text-paper\/90     { color: rgba(13,26,46,0.9) !important; }
 .light .text-muted         { color: #4a6080 !important; }
 .light .text-ink           { color: #f0f6ff !important; }
 
